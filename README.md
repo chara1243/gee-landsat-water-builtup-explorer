@@ -28,7 +28,7 @@ vegetation and thermal maps, with statistics, charts and one-click exports.
 ## Quick start
 1. Open the [Earth Engine Code Editor](https://code.earthengine.google.com/) (free account required).
 2. Draw or import your study area and name the import **`AOI`** (without it, a demo area is used).
-3. Create a new script, paste the contents of [`water_builtup_explorer.js`](water_builtup_explorer.js), and click **Run**.
+3. Create a new script, paste the contents of [`scripts/gee-landsat-water-builtup-explorer.js`](scripts/gee-landsat-water-builtup-explorer.js), and click **Run**.
 4. Adjust parameters in the left panel and click **Run analysis**.
 5. Use the **Export** buttons, then start the tasks in the **Tasks** tab.
 
