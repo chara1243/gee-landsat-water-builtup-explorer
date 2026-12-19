@@ -49,7 +49,7 @@ See [`docs/PARAMETERS.md`](docs/PARAMETERS.md) for all controls.
 If you use this software, please cite:
 
 > Bhattarai, C. (2026). *Landsat 8/9 Water & Built-up Explorer* (Version 1.0.0) [Computer software].
-> https://github.com/YOUR-USERNAME/gee-landsat-water-builtup-explorer
+> https://github.com/chara1243/gee-landsat-water-builtup-explorer
 
 GitHub shows a "Cite this repository" button generated from [`CITATION.cff`](CITATION.cff).
 
