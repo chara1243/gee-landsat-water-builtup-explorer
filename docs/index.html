@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landsat 8/9 Water &amp; Built-up Explorer</title>
+  <meta name="description" content="Interactive Google Earth Engine app for NDWI, MNDWI, NDBI, NDVI, BUI and LST analysis using Landsat 8/9.">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">Google Earth Engine &middot; Landsat 8/9</p>
+      <h1>Landsat 8/9 Water &amp; Built-up Explorer</h1>
+      <p class="lead">An interactive Google Earth Engine app for NDWI, MNDWI, NDBI, NDVI, BUI and land surface temperature analysis using open Landsat data.</p>
+      <a class="btn" href="https://github.com/chara1243/gee-landsat-water-builtup-explorer">View on GitHub</a>
+      <a class="btn ghost" href="https://github.com/chara1243/gee-landsat-water-builtup-explorer/tree/main/scripts">Get the code</a>
+      <a class="btn ghost" href="#quickstart">Quick start</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card"><h3>Open Landsat data</h3><p>USGS Landsat 8 and 9 Collection 2 Level-2, masked for cloud, shadow and cirrus.</p></div>
+        <div class="card"><h3>Six layers</h3><p>NDWI, MNDWI, NDBI, NDVI, BUI and land surface temperature in deg C.</p></div>
+        <div class="card"><h3>Land-cover classes</h3><p>Water, built-up, vegetation and bare land from adjustable thresholds.</p></div>
+        <div class="card"><h3>Statistics and charts</h3><p>Class areas, index statistics, temperature by class, time series and histograms.</p></div>
+        <div class="card"><h3>Interactive UI</h3><p>Parameter panel, legends, opacity control and a click-on-map pixel inspector.</p></div>
+        <div class="card"><h3>One-click export</h3><p>GeoTIFF exports of the index stack and class map to Google Drive at 30 m.</p></div>
+      </div>
+    </section>
+
+    <section id="indices">
+      <h2>Indices</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Index</th><th>Formula</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>NDWI</td><td>(Green - NIR) / (Green + NIR)</td><td>Open water</td></tr>
+            <tr><td>MNDWI</td><td>(Green - SWIR1) / (Green + SWIR1)</td><td>Water, less built-up noise</td></tr>
+            <tr><td>NDBI</td><td>(SWIR1 - NIR) / (SWIR1 + NIR)</td><td>Built-up surfaces</td></tr>
+            <tr><td>NDVI</td><td>(NIR - Red) / (NIR + Red)</td><td>Vegetation</td></tr>
+            <tr><td>BUI</td><td>NDBI - NDVI</td><td>Built-up intensity</td></tr>
+            <tr><td>LST</td><td>ST_B10 x 0.00341802 + 149.0 - 273.15</td><td>Surface temperature (deg C)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>Quick start</h2>
+      <ol class="steps">
+        <li>Open the <a href="https://code.earthengine.google.com/">Earth Engine Code Editor</a> and sign in.</li>
+        <li>Import or draw your study area and name it <code>AOI</code>.</li>
+        <li>Copy the script from the <a href="https://github.com/chara1243/gee-landsat-water-builtup-explorer/tree/main/scripts">scripts folder</a>, paste it into a new script and click Run.</li>
+        <li>Adjust parameters in the left panel and click Run analysis.</li>
+        <li>Use the Export buttons, then start the tasks in the Tasks tab.</li>
+      </ol>
+    </section>
+
+    <section id="cite">
+      <h2>Cite</h2>
+      <pre>Bhattarai, C. (2026). Landsat 8/9 Water &amp; Built-up Explorer (Version 1.0.0) [Computer software]. https://github.com/chara1243/gee-landsat-water-builtup-explorer</pre>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Charan Bhattarai &middot; MIT License</footer>
+</body>
+</html>
