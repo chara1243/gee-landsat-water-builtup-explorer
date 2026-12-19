@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Landsat 8/9 Water & Built-up Explorer: a Google Earth Engine app for NDWI, MNDWI, NDBI, NDVI, BUI and LST analysis"
+type: software
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Bhattarai
+    given-names: Charan
+repository-code: "https://github.com/YOUR-USERNAME/gee-landsat-water-builtup-explorer"
+keywords:
+  - Google Earth Engine
+  - Landsat
+  - NDWI
+  - MNDWI
+  - NDBI
+  - NDVI
+  - land surface temperature
+  - remote sensing
+  - urban
